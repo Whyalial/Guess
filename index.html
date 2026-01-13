@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>GUESS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container fade">
+        <header>
+            <h1> GUESS </h1>
+        </header>
+
+        <div class="info">
+            <span>⭐ <strong id="score">0</strong></span>
+            <span>⏱️ <strong id="timer">30</strong>s</span>
+        </div>
+
+        <select id="categoria">
+            <option value="filmes">🎬 Filmes</option>
+            <option value="musicas">🎵 Músicas</option>
+            <option value="bandas">🎸 Bandas</option>
+        </select>
+
+        <p class="emoji" id="emojiPergunta">🧐</p>
+
+        <input
+            type="text"
+            id="resposta"
+            placeholder="Digite sua resposta"
+            style="display:none;"
+            autocomplete="off"
+        />
+    
+        <button id="themeToggle">🌙</button>
+        <button id="startBtn">Iniciar</button>
+        <button id="responderBtn" type="button">Responder</button>
+        <button id="cancelarBtn" style="display:none;">Cancelar</button>
+        <button id="jogarNovamenteBtn" style="display:none;">Jogar novamente</button>
+
+        <p id="feedback"></p>
+
+        <button class="next" onclick="proximaPergunta()">➡️ Próximo</button>
+    </div>
+
+<script src="src/script.js"></script>
+</body>
+
+</html>
+
